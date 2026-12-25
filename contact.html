@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اطلب تجربة | SyncLead</title>
+<meta name="description" content="قولنا بتبيع إيه وفريقك كام واحد، ونحددلك ميعاد نوريك فيه SyncLead شغال.">
+<meta name="theme-color" content="#FFC21A">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="SyncLead">
+<meta property="og:title" content="اطلب تجربة | SyncLead">
+<meta property="og:description" content="قولنا بتبيع إيه وفريقك كام واحد، ونحددلك ميعاد نوريك فيه SyncLead شغال.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/rakkas-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="contact">
+<a class="skip" href="#main">روح للمحتوى</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="SyncLead، الصفحة الرئيسية"><img src="assets/logo-on-yellow.svg" width="445" height="79" alt="SyncLead"></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">القايمة</button>
+  <nav id="nav" aria-label="القايمة الرئيسية">
+    <a href="features.html">المميزات</a>
+    <a href="pricing.html">الأسعار</a>
+    <a href="your-data.html">بياناتك</a>
+    <a href="contact.html" aria-current="page">كلمنا</a>
+    <a class="btn btn-ink" href="contact.html">اطلب تجربة</a>
+  </nav>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>اطلب تجربة</h1><p>املأ دول، ورسالتك هتتجهز وتبعتها أنت بنفسك. الموقع مابيحفظش أي حاجة تكتبها هنا.</p></div></section>
+<div class="wrap split form-split">
+<form id="demo" novalidate>
+  <div class="f"><label for="n">اسمك</label><input id="n" name="name" type="text" autocomplete="name" required></div>
+  <div class="f"><label for="c">شركتك بتبيع إيه؟</label><input id="c" name="biz" type="text" autocomplete="organization" required></div>
+  <div class="f"><label for="p">رقم نكلمك عليه</label><input id="p" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required></div>
+  <div class="f"><label for="t">فريق المبيعات كام واحد؟</label><select id="t" name="team"><option>1 إلى 3</option><option selected>4 إلى 10</option><option>11 إلى 25</option><option>أكتر من 25</option></select></div>
+  <fieldset class="f"><legend>عملاءك بييجوا منين؟</legend>
+    <label class="ck"><input type="checkbox" name="ch" value="واتساب" checked>واتساب</label>
+    <label class="ck"><input type="checkbox" name="ch" value="ماسنجر">ماسنجر</label>
+    <label class="ck"><input type="checkbox" name="ch" value="إنستجرام">إنستجرام</label>
+  </fieldset>
+  <div class="f"><label for="m">حاجة تانية نعرفها؟ (اختياري)</label><textarea id="m" name="msg" rows="3"></textarea></div>
+  <p class="err" id="err" role="alert"></p>
+  <button class="btn btn-ink btn-big" type="submit">جهز الرسالة</button>
+  <div class="ready" id="ready" hidden tabindex="-1">
+    <h2>رسالتك جاهزة</h2><pre id="out"></pre>
+    <div class="row"><a class="btn btn-ink" id="go-wa" hidden rel="noopener" target="_blank">ابعتها على واتساب</a><a class="btn btn-line" id="go-mail" hidden>ابعتها بالإيميل</a><button class="btn btn-line" id="copy" type="button">انسخها</button></div>
+    <p id="nocontact" hidden>لسه مفيش رقم أو إيميل متسجل في الموقع. انسخ الرسالة لحد ما يتضافوا.</p>
+  </div>
+</form>
+<aside><h2>أو كلمنا على طول</h2><ul class="plain-c">
+    <li>واتساب: <span class="todo" title="يتكتب في config.json">[رقم الواتساب]</span></li>
+    <li>تليفون: <span class="todo" title="يتكتب في config.json">[رقم التليفون]</span></li>
+    <li>إيميل: <span class="todo" title="يتكتب في config.json">[الإيميل]</span></li>
+    </ul>
+<h2>هنعمل إيه في التجربة</h2><ol><li>نفهم عملاءك بييجوا منين ومين بيرد عليهم.</li><li>نوريك السيستم ببيانات تجريبية شبه شغلك.</li><li>نقولك بصراحة لو مش مناسب ليك.</li></ol></aside>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand" href="index.html"><img src="assets/logo-on-dark.svg" width="445" height="79" alt="SyncLead"></a>
+      <p>كل عميل له دور، وكل دور له صاحب.</p>
+    </div>
+    <nav aria-label="صفحات الموقع">
+      <ul><li><a href="features.html">المميزات</a></li><li><a href="pricing.html">الأسعار</a></li><li><a href="your-data.html">بياناتك</a></li><li><a href="contact.html">كلمنا</a></li></ul>
+    </nav>
+    <nav aria-label="الشروط والخصوصية">
+      <ul><li><a href="terms.html">شروط الاستخدام</a></li><li><a href="privacy.html">سياسة الخصوصية</a></li></ul>
+    </nav>
+    <ul>
+    <li>واتساب: <span class="todo" title="يتكتب في config.json">[رقم الواتساب]</span></li>
+    <li>تليفون: <span class="todo" title="يتكتب في config.json">[رقم التليفون]</span></li>
+    <li>إيميل: <span class="todo" title="يتكتب في config.json">[الإيميل]</span></li>
+    </ul>
+  </div>
+  <p class="wrap legal">© 2026 SyncLead. واتساب وماسنجر وإنستجرام علامات تجارية لشركة Meta، وتليجرام علامة تجارية لصاحبها. SyncLead مش تابع لأي واحدة منهم.</p>
+</footer>
+<script src="assets/site.js" defer></script>
+<script src="assets/config.js" defer></script>
+<script src="assets/contact.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+window.SL={"whatsapp":"","email":""};

@@ -1,1 +1,3 @@
-# synclead-website
+# SyncLead website
+
+معاينة لموقع SyncLead التسويقي. الأسعار والشروط مسودة ولسه ما اتعتمدتش.
